@@ -1,5 +1,5 @@
 import { Carousel, CarouselCaption } from 'react-bootstrap'
-// import './banner.css'
+import './banner.css'
 
 export default function Banner() {
     return (
@@ -8,24 +8,24 @@ export default function Banner() {
             <Carousel.Item>
                 <img 
                 className="d-block w-100 banner-img"
-                src="https://c4.wallpaperflare.com/wallpaper/849/329/265/easter-egg-bunny-toy-wallpaper-preview.jpg"
+                src="https://i.pinimg.com/originals/13/b3/97/13b3971e04ec57d315997109e305d1e1.jpg"
                 alt="First slide"
                 />
-                <Carousel.Caption>
-                    <h3>Hot Deals</h3>
-                    <p>Save big on popular gadgets</p>
-                </Carousel.Caption>
+                <CarouselCaption>
+                    <h3>Лучшие плюшевые друзья</h3>
+                    <p>Со всего мира!</p>
+                </CarouselCaption>
                 </Carousel.Item>
                 <Carousel.Item>
                     <img
                     className="d-block w-100 banner-img"
-                    src="https://i.pinimg.com/736x/5b/74/0e/5b740e66c35e089d29bc5629bd627599.jpg"
+                    src="https://i.pinimg.com/originals/bd/5c/b9/bd5cb98dd513d8081d36b2490f163f10.jpg"
                     alt="Second slide"
                 />
-                <Carousel.Caption>
-                    <h3>New Arrivals</h3>
-                    <p>Check the latest products</p>
-                </Carousel.Caption>
+                <CarouselCaption>
+                    <h3>Заходите в каталог</h3>
+                    <p>И выбирайте лучшего друга малышу</p>
+                </CarouselCaption>
                 </Carousel.Item>
                 </Carousel> 
         </div>

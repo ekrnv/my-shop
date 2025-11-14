@@ -25,7 +25,7 @@ export default function ProductCard({product, onAddToCart}: Props) {
                     <div className='mt-auto d-flex justify-content-between align-items-center'>
                         <strong>${product.price.toFixed(2)}</strong>
                         <Button variant='primary' onClick={() => onAddToCart?.(product)}>
-                        Add to cart
+                        В корзину
                         </Button>
                     </div>
                 </Card.Body>

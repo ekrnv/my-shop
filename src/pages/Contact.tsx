@@ -15,11 +15,11 @@ export default function Contact() {
 
         return(
             <div className="conntainer py-4"> 
-                <h2>Contact</h2>
-                {submitted && <Alert variant="success">Thanks, we'll get back to you!</Alert>}
+                <h2>Напишите нам</h2>
+                {submitted && <Alert variant="success">Спасибо, мы свяжемся с Вами!</Alert>}
                 <Form onSubmit={onSubmit}>
                     <Form.Group className="mb-3"> 
-                        <Form.Label>name</Form.Label> 
+                        <Form.Label>Имя</Form.Label> 
                         <Form.Control value={name} onChange={e => setName(e.target.value)} required />
                     </Form.Group> 
 
@@ -31,10 +31,10 @@ export default function Contact() {
 
                     
                     <Form.Group className="mb-3"> 
-                        <Form.Label>Message</Form.Label> 
+                        <Form.Label>Ваше сообщение</Form.Label> 
                         <Form.Control as="textarea" rows={4} value={message} onChange={e => setMessage(e.target.value)} />
                     </Form.Group>
-                    <Button type="submit">Send</Button>
+                    <Button type="submit">Отправить</Button>
                 </Form>
 
             </div> // py это вертикальные отступы, 4 это пиксели
